@@ -1,0 +1,16 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>preview</LangVersion>
+    <FastEndpointsVersion>5.28.0</FastEndpointsVersion>
+    <MediatRVersion>12.1.1</MediatRVersion>
+    <QuartzVersion>3.9.0</QuartzVersion>
+    <HangfireAspNetCoreVersion>1.8.11</HangfireAspNetCoreVersion>
+    <SerilogAspNetCoreVersion>8.0.0</SerilogAspNetCoreVersion>
+    <SerilogFileSinkVersion>5.0.0</SerilogFileSinkVersion>
+    <SerilogMSSqlSinkVersion>6.4.0</SerilogMSSqlSinkVersion>
+    <EntityFrameworkCoreVersion>8.0.6</EntityFrameworkCoreVersion>
+  </PropertyGroup>
+</Project>
